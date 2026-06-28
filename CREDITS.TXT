@@ -1,0 +1,10 @@
+NFT Final Project - Internet Bot (Apache JMeter)
+SCE - Shamoon College of Engineering
+Course: Non-Functional Software Testing (NFT)
+
+Team Members:
+1. Shhd Jbareen - ID: [FILL YOUR ID] - shhdjb@ac.sce.ac.il
+2. Rana Younis - ID: [FILL YOUR ID] - ranayo@ac.sce.ac.il
+
+Project Type: DEFAULT (Apache JMeter)
+Website Tested: https://automationexercise.com

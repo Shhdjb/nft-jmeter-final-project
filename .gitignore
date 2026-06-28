@@ -1,0 +1,25 @@
+# JMeter installation (download separately - ~230MB)
+tools/
+
+# Large/regeneratable test artifacts
+results/*.jtl
+results/smoke_html_report/
+results/html_report/
+jmeter.log
+
+# Temp files
+*.html
+cookies.txt
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Lock files
+.~lock.*
