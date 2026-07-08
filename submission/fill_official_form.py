@@ -50,7 +50,7 @@ JMETER_FUNCTIONS = [
     "Transaction Controller – קיבוץ 7 שלבי התהליך העסקי לטרנזקציה אחת.",
     "HTTP Request Samplers (7) – GET לכל שלב בתהליך.",
     "JSON PostProcessor – חילוץ extracted_product_id, extracted_product_name, api_response_code.",
-    "Regex Extractor, Response Assertion (Code+Body), Duration Assertion, Constant Timer, Summary Report, HTML Dashboard (-e -o).",
+    "JSON PostProcessor, Regex Extractor, Response Assertion, JSONPathAssertion, Duration Assertion, Constant Timer, Summary Report, HTML Dashboard (-e -o).",
 ]
 
 PARAMETERIZATION = [
